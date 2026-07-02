@@ -1,0 +1,9 @@
+{
+  "name": "Lakshmi",
+  "short_name": "Lakshmi",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8ee",
+  "theme_color": "#5b42b4",
+  "icons": []
+}
